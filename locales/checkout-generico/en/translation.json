@@ -221,6 +221,7 @@
 	"speiPayment.modalErrorMessage": "We couldn't generate the reference, please try again.",
 	"speiPayment.modalTryAgain": "Try again",
 	"speiPayment.title": "Bank transfer",
+	"speiPayment.maximumAmount": "Available in payments under {{amount}} MXN per transaction.",
 
 	"cryptoPayment.title": "Cryptocurrency",
 	"cryptoPayment.minimumAmount": "Available in payments greater than",
