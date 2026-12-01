@@ -221,6 +221,7 @@
 	"speiPayment.modalErrorMessage": "Ocurrió un error al generar la referencia, por favor intenta de nuevo.",
 	"speiPayment.modalTryAgain": "Intentar de nuevo",
 	"speiPayment.title": "Transferencia bancaria",
+	"speiPayment.maximumAmount": "Disponible en pagos menores a {{amount}} MXN por movimiento.",
 
 	"cryptoPayment.title": "Criptomoneda",
 	"cryptoPayment.minimumAmount": "Disponible en pagos mayores a",
